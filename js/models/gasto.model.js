@@ -1,0 +1,3 @@
+'use strict'
+
+// clase GastoCombustible
